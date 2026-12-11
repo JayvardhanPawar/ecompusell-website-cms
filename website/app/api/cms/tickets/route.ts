@@ -1,0 +1,5 @@
+import {session,admin,origin,reply,fail,rate} from '@/lib/cms/auth';
+import {database} from '@/lib/cms/store';
+import {backfillTickets,deliverTickets} from '@/lib/hub-delivery';
+export async function GET(req:Request){try{admin(await session(req));const db=database();return reply({counts:(await db.prepare('SELECT status,count(*) AS count FROM hub_outbox GROUP BY status').all()).results,unqueued:await db.prepare('SELECT count(*) AS count FROM support_tickets t WHERE NOT EXISTS(SELECT 1 FROM hub_outbox o WHERE o.id=t.request_id)').first(),tickets:(await db.prepare('SELECT t.ticket,t.created_at,t.attachment_count,o.status,o.attempts,o.last_error FROM support_tickets t LEFT JOIN hub_outbox o ON t.request_id=o.id ORDER BY t.created_at DESC LIMIT 100').all()).results})}catch(e){return fail(e)}}
+export async function POST(req:Request){try{origin(req);const s=await session(req);admin(s);await rate('hub-retry:'+s.id,30);const queued=await backfillTickets();return reply({queued,...await deliverTickets(5)})}catch(e){return fail(e)}}

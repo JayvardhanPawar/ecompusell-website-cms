@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "cwc-4500s",
+    "name": "CWC 4500s Multifunction Laser Printer",
+    "type": "Laser",
+    "color": "Mono",
+    "category": "printers",
+    "format": "A4",
+    "function": "Multifunction",
+    "compatibleIds": [
+      "4500s-Tray-Single",
+      "4500s-Tray-Double"
+    ],
+    "speed": "45–49 ppm",
+    "image": "/images/4500s/main.webp",
+    "img1": "/images/4500s/img1.webp",
+    "img2": "/images/4500s/img2.webp",
+    "img3": "/images/4500s/img3.webp",
+    "specSummary": [
+      "Print speed: 45–49 ppm",
+      "First print out time: ≤ 5.9 seconds",
+      "Print, Copy & Scan",
+      "Legal-size Flatbed + SPDF scanner",
+      "60-sheet ADF capacity",
+      "Automatic duplex printing, copying and scanning",
+      "1GB DDR3 memory",
+      "1.2 GHz processor",
+      "3.5-inch touch screen",
+      "Dual-band Wi-Fi 2.4 GHz / 5 GHz",
+      "Maximum paper input capacity: 1,450 sheets",
+      "Print languages: PCL6, PS",
+      "USB 2.0, Ethernet and Wi-Fi connectivity",
+      "Made in India"
+    ],
+    "details": {
+      "print_specification": [
+        {
+          "title": "Print Speed",
+          "desc": "45 ppm to 49 ppm"
+        },
+        {
+          "title": "First Print Out Time",
+          "desc": "≤ 5.9 seconds"
+        },
+        {
+          "title": "Monthly Volume",
+          "desc": "1,000 to 10,000 sheets"
+        },
+        {
+          "title": "Monthly Duty Cycle",
+          "desc": "150,000 sheets"
+        },
+        {
+          "title": "Printer Language",
+          "desc": "PCL6, PS"
+        },
+        {
+          "title": "Processor Speed",
+          "desc": "1.2 GHz"
+        },
+        {
+          "title": "Memory",
+          "desc": "1 GB DDR3"
+        },
+        {
+          "title": "Auto Duplex Print",
+          "desc": "Yes"
+        },
+        {
+          "title": "Duplex Print Speed",
+          "desc": "20 spm (A4) / 21 spm (Letter)"
+        },
+        {
+          "title": "Duplex Print Supported Paper Size",
+          "desc": "A4, Letter, Legal, Folio, Oficio"
+        },
+        {
+          "title": "Other Printing Functions",
+          "desc": "Booklet printing, Secure printing, USB disk printing"
+        },
+        {
+          "title": "Control Panel",
+          "desc": "3.5-inch touch screen"
+        },
+        {
+          "title": "U-Disk Print",
+          "desc": "Yes"
+        }
+      ],
+      "copy_specification": [
+        {
+          "title": "Copy Speed",
+          "desc": "FB single-sided A4: 42 cpm; FB single-sided Letter: 44 cpm; ADF single-sided A4: 42 cpm; ADF double-sided A4: 20 pages/min"
+        },
+        {
+          "title": "First Copy Out Time",
+          "desc": "FB: less than 10 seconds; ADF: less than 11 seconds; ADF duplex: ≤20 seconds"
+        },
+        {
+          "title": "Copy Resolution",
+          "desc": "FB: Maximum 600 × 600 dpi; ADF: Maximum 600 × 600 dpi"
+        },
+        {
+          "title": "Duplex Copy Speed",
+          "desc": "ADF duplex A4: 20 pages/min"
+        },
+        {
+          "title": "Copy Special Features",
+          "desc": "Copy settings, original size, copy type, duplex copy, brightness, zoom, collate, multiple pages in one, clone, poster, flip mode"
+        },
+        {
+          "title": "Copy Reduce / Enlarge Settings",
+          "desc": "25%–400%"
+        },
+        {
+          "title": "Maximum Copy Pages",
+          "desc": "99 sheets"
+        }
+      ],
+      "scan_specification": [
+        {
+          "title": "Scanner Type",
+          "desc": "Flatbed + DADF (SPDF)"
+        },
+        {
+          "title": "Scanner Mode",
+          "desc": "Color, Gray, Black & White"
+        },
+        {
+          "title": "ADF Capacity",
+          "desc": "60 sheets"
+        },
+        {
+          "title": "Scan Speed",
+          "desc": "24 ppm (A4) / 48 ipm (A4); 25 ppm (Letter) / 50 ipm (Letter)"
+        },
+        {
+          "title": "Maximum Scan Size",
+          "desc": "FB: 216 × 297 mm (Legal); ADF: 216 × 356 mm"
+        },
+        {
+          "title": "Maximum Scan DPI",
+          "desc": "FB pull scan: 2400 × 2400 dpi; FB push scan: 600 × 600 dpi; ADF pull scan: 600 × 600 dpi"
+        },
+        {
+          "title": "Scan Destinations",
+          "desc": "PC, E-mail, FTP, SMB, U-Disk"
+        },
+        {
+          "title": "Auto Duplex Scan",
+          "desc": "Yes"
+        }
+      ],
+      "paper_handling": [
+        {
+          "title": "Paper Input Tray",
+          "desc": "250 sheets"
+        },
+        {
+          "title": "Optional Input Paper Tray",
+          "desc": "550 sheets each, maximum 2 optional trays"
+        },
+        {
+          "title": "Multipurpose Tray",
+          "desc": "100 sheets"
+        },
+        {
+          "title": "Maximum Paper Input Capacity",
+          "desc": "1,450 sheets"
+        },
+        {
+          "title": "Paper Output Tray",
+          "desc": "150 sheets"
+        },
+        {
+          "title": "Media Types",
+          "desc": "A4, A5, B5, ISO B5, A6, Letter, Legal, Executive, Folio, Oficio, Statement, Japanese Postcard, Monarch Envelope, DL Envelope, C5 Envelope, C6 Envelope, No.10 Envelope, ZL Envelope, Big 16K, Big 32K, 16K, 32K, B6, Yougata4, Postcard, Yougata3, Nagagata3, Yougata2"
+        },
+        {
+          "title": "Minimum Supported Size",
+          "desc": "80 × 148 mm"
+        },
+        {
+          "title": "Maximum Supported Size",
+          "desc": "216 × 356 mm"
+        },
+        {
+          "title": "Media Weight",
+          "desc": "Input tray: 60–120 g/m²; Multipurpose tray: 60–200 g/m²; Optional tray: 60–120 g/m²"
+        }
+      ],
+      "general": [
+        {
+          "title": "Function",
+          "desc": "Print, Copy, Scan"
+        },
+        {
+          "title": "Fax",
+          "desc": "Not Available"
+        },
+        {
+          "title": "Display",
+          "desc": "3.5-inch Touch Screen"
+        },
+        {
+          "title": "Processor",
+          "desc": "1.2 GHz"
+        },
+        {
+          "title": "RAM",
+          "desc": "1 GB DDR3"
+        },
+        {
+          "title": "Connectivity",
+          "desc": "USB 2.0, Ethernet and Wi-Fi"
+        },
+        {
+          "title": "Interface",
+          "desc": "High-speed USB 2.0; IEEE 802.3 10/100/1000Base-Tx; Wi-Fi 2.4G/5G; USB Host and rear USB Device"
+        },
+        {
+          "title": "Wi-Fi",
+          "desc": "2.4 GHz / 5 GHz"
+        },
+        {
+          "title": "Power Consumption",
+          "desc": "Print average: ≤650W; Ready: ≤8W; Sleep: ≤1.4W"
+        },
+        {
+          "title": "Noise",
+          "desc": "Ready: ≤30 dB(A); Print: ≤56 dB(A); Scan: ≤56 dB(A); Copy: ≤57 dB(A); Mute printing: ≤50 dB(A)"
+        },
+        {
+          "title": "Dimensions (W×D×H)",
+          "desc": "476 × 368 × 378 mm"
+        },
+        {
+          "title": "Product Weight",
+          "desc": "12 kg"
+        },
+        {
+          "title": "Package Size (W×D×H)",
+          "desc": "559 × 444 × 488 mm"
+        },
+        {
+          "title": "Package Gross Weight",
+          "desc": "16 kg"
+        },
+        {
+          "title": "Operating Temperature Range",
+          "desc": "Recommended temperature: 10–32°C; Humidity range: 20%–80%"
+        },
+        {
+          "title": "Input Voltage",
+          "desc": "AC 220–240V, 50/60Hz, 6.5A"
+        },
+        {
+          "title": "Country of Origin",
+          "desc": "India"
+        },
+        {
+          "title": "Warranty",
+          "desc": "5-Year Warranty Support, subject to applicable terms and conditions"
+        }
+      ],
+      "operating_system": [
+        {
+          "title": "Windows",
+          "desc": "Windows Server 2016 / Server 2019 / Server 2022 / Windows 10 (32/64-bit) / Windows 11 (64-bit)"
+        },
+        {
+          "title": "Mac OS",
+          "desc": "Mac OS 10.13, 10.14, 10.15, 11, 12, 13, 14, 15"
+        },
+        {
+          "title": "Linux",
+          "desc": "Linux 18.04 / 22.04 / 24.04; Ubuntu 16.04 (x86/64); Maya; BOSS"
+        }
+      ],
+      "security": [
+        {
+          "title": "Secure Print",
+          "desc": "4-digit release code for confidential print jobs"
+        },
+        {
+          "title": "Access Control",
+          "desc": "Restrict access to printer settings and control panel functions"
+        },
+        {
+          "title": "Network Security",
+          "desc": "IPSec, SSL/TLS and 802.1X support"
+        }
+      ],
+      "features": [
+        {
+          "title": "High-Speed Printing",
+          "desc": "Print speed of 45–49 ppm"
+        },
+        {
+          "title": "Legal Size Flatbed",
+          "desc": "Legal-size flatbed scanner for document-heavy workflows"
+        },
+        {
+          "title": "High-Volume Paper Capacity",
+          "desc": "Expandable paper capacity up to 1,450 sheets"
+        },
+        {
+          "title": "Automatic Duplex",
+          "desc": "Automatic two-sided printing, copying and scanning"
+        },
+        {
+          "title": "Secure Printing",
+          "desc": "4-digit secure release code"
+        },
+        {
+          "title": "Toner Saving Mode",
+          "desc": "Toner-saving mode to reduce consumption and extend cartridge life"
+        }
+      ],
+      "consumable": [
+        {
+          "title": "Cartridge Style",
+          "desc": "Separate Drum and Toner"
+        },
+        {
+          "title": "Toner Cartridge",
+          "desc": "CWC-T4503 / CWC-T4506"
+        },
+        {
+          "title": "Toner Cartridge Yield - CWC-T4503",
+          "desc": "3,000 sheets"
+        },
+        {
+          "title": "Toner Cartridge Yield - CWC-T4506",
+          "desc": "6,000 sheets"
+        },
+        {
+          "title": "Drum",
+          "desc": "CWC-D4500"
+        },
+        {
+          "title": "Drum Yield",
+          "desc": "15,000 sheets"
+        }
+      ]
+    },
+    "drivers": {}
+  },
+  {
+    "id": "cwc-4055",
+    "name": "CWC 4055 Multifunction Laser Printer",
+    "type": "Laser",
+    "color": "Mono",
+    "category": "printers",
+    "format": "A4",
+    "function": "Multifunction",
+    "compatibleIds": [
+      "4055-Tray-Single",
+      "4055-Tray-Double"
+    ],
+    "speed": "41–45 ppm",
+    "image": "/images/4055/main.webp",
+    "img1": "/images/4055/img1.webp",
+    "img2": "/images/4055/img2.webp",
+    "img3": "/images/4055/img3.webp",
+    "specSummary": [
+      "Print speed: 41–45 ppm",
+      "First print out time: ≤ 6.9 seconds",
+      "Print, Copy, Scan & Fax",
+      "Automatic duplex printing",
+      "Flatbed + DADF (SPDF) scanning",
+      "60-sheet ADF capacity",
+      "512 MB memory",
+      "1.2 GHz processor",
+      "3.5-inch touch screen display",
+      "Dual-band Wi-Fi 2.4 GHz / 5 GHz",
+      "Maximum paper input capacity: 1,450 sheets",
+      "1200 × 1200 dpi print resolution",
+      "Made in India"
+    ],
+    "details": {
+      "print_specification": [
+        {
+          "title": "Print Speed",
+          "desc": "41 ppm to 45 ppm"
+        },
+        {
+          "title": "First Print Out Time",
+          "desc": "≤ 6.9 seconds"
+        },
+        {
+          "title": "Monthly Volume",
+          "desc": "1,000 to 10,000 sheets"
+        },
+        {
+          "title": "Monthly Duty Cycle",
+          "desc": "150,000 sheets"
+        },
+        {
+          "title": "Printer Language",
+          "desc": "PCL5e, PCL6, PS3, PDF"
+        },
+        {
+          "title": "Processor Speed",
+          "desc": "1.2 GHz"
+        },
+        {
+          "title": "Memory",
+          "desc": "512 MB"
+        },
+        {
+          "title": "Auto Duplex Print",
+          "desc": "Yes"
+        },
+        {
+          "title": "Duplex Print Speed",
+          "desc": "20 spm (A4) / 21 spm (Letter)"
+        },
+        {
+          "title": "Duplex Print Supported Paper Size",
+          "desc": "A4, Letter, Legal, Folio, Oficio"
+        },
+        {
+          "title": "Print Resolution",
+          "desc": "1200 × 1200 dpi"
+        },
+        {
+          "title": "Other Printing Functions",
+          "desc": "Booklet printing, Secure printing, USB disk printing"
+        }
+      ],
+      "copy_specification": [
+        {
+          "title": "Copy Speed",
+          "desc": "41 ppm to 45 ppm"
+        },
+        {
+          "title": "First Copy Out Time",
+          "desc": "Flatbed: less than 10 seconds; ADF: less than 11 seconds"
+        },
+        {
+          "title": "Maximum Copy Pages",
+          "desc": "99"
+        },
+        {
+          "title": "Copy Reduce / Enlarge Settings",
+          "desc": "25%–400%"
+        },
+        {
+          "title": "Copy Special Features",
+          "desc": "ID copy, Receipt copy, N-up copy, Clone copy, Poster copy, Collated copy, Watermark copy"
+        }
+      ],
+      "scan_specification": [
+        {
+          "title": "Scanner Type",
+          "desc": "Flatbed + DADF (SPDF)"
+        },
+        {
+          "title": "Auto Duplex Scan",
+          "desc": "Yes"
+        },
+        {
+          "title": "ADF Capacity",
+          "desc": "60 sheets"
+        },
+        {
+          "title": "Scan Speed",
+          "desc": "24 ppm (A4) / 48 ipm (A4); 25 ppm (Letter) / 50 ipm (Letter)"
+        },
+        {
+          "title": "Maximum Scan Size",
+          "desc": "Flatbed: 216 × 297 mm; ADF: 216 × 356 mm"
+        },
+        {
+          "title": "Color Scanning",
+          "desc": "Yes"
+        },
+        {
+          "title": "Scan Destinations",
+          "desc": "PC, E-mail, FTP, SMB, Thumb drive"
+        }
+      ],
+      "fax_specification": [
+        {
+          "title": "Fax Type",
+          "desc": "Mono"
+        },
+        {
+          "title": "Modem Speed",
+          "desc": "33.6 Kbps"
+        },
+        {
+          "title": "Fax Memory",
+          "desc": "650 pages"
+        },
+        {
+          "title": "Fax Resolution",
+          "desc": "Standard: 200 × 100 dpi; Fine: 200 × 200 dpi; Super fine: 200 × 400 dpi; Picture: 300 × 300 dpi"
+        },
+        {
+          "title": "Coded System",
+          "desc": "MH / MR / MMR / JBIG"
+        },
+        {
+          "title": "Compatibility",
+          "desc": "ITU-T SG3 / ECM"
+        }
+      ],
+      "paper_handling": [
+        {
+          "title": "Paper Input Tray",
+          "desc": "250 sheets"
+        },
+        {
+          "title": "Optional Input Paper Tray",
+          "desc": "550 sheets each, maximum 2 optional trays"
+        },
+        {
+          "title": "Multipurpose Tray",
+          "desc": "100 sheets"
+        },
+        {
+          "title": "Maximum Paper Input Capacity",
+          "desc": "1,450 sheets"
+        },
+        {
+          "title": "Paper Output Tray",
+          "desc": "150 sheets"
+        },
+        {
+          "title": "Media Types",
+          "desc": "A4, A5, B5, ISO B5, A6, Letter, Legal, Executive, Folio, Oficio, Statement, Japanese Postcard, Monarch Env, DL Env, C5 Env, C6 Env, No.10 Env, ZL Env, Big 16K, Big 32K, 16K, 32K, B6, Yougata4, Postcard, Yougan3, Nagagata3, Yougata2"
+        },
+        {
+          "title": "Media Weight",
+          "desc": "Input tray: 60–120 g/m²; Multipurpose tray: 60–200 g/m²; Optional tray: 60–120 g/m²"
+        }
+      ],
+      "general": [
+        {
+          "title": "Display",
+          "desc": "3.5-inch Touch Screen"
+        },
+        {
+          "title": "Processor",
+          "desc": "1.2 GHz"
+        },
+        {
+          "title": "RAM",
+          "desc": "512 MB"
+        },
+        {
+          "title": "Print Resolution",
+          "desc": "1200 × 1200 dpi"
+        },
+        {
+          "title": "First Print Out Time",
+          "desc": "≤ 6.9 seconds"
+        },
+        {
+          "title": "Interface",
+          "desc": "High-speed USB 2.0; IEEE 802.3 10/100/1000Base-Tx; WiFi (2.4G/5G)"
+        },
+        {
+          "title": "Interface Type",
+          "desc": "USB 2.0, Ethernet, WiFi 2.4 GHz / 5 GHz"
+        },
+        {
+          "title": "Wi-Fi",
+          "desc": "Dual-band 2.4 GHz / 5 GHz"
+        },
+        {
+          "title": "Dimensions (W×D×H)",
+          "desc": "415 × 365 × 370 mm"
+        },
+        {
+          "title": "Product Weight (Without Cartridge)",
+          "desc": "12.5 kg"
+        },
+        {
+          "title": "Package Size (W×D×H)",
+          "desc": "559 × 444 × 489 mm"
+        },
+        {
+          "title": "Package Weight (With Cartridge)",
+          "desc": "14.7 kg"
+        },
+        {
+          "title": "Operating Temperature",
+          "desc": "Recommended temperature: 10–32°C; Humidity range: 20%–80%"
+        },
+        {
+          "title": "Input Voltage",
+          "desc": "220V; AC220V–240V, 50/60Hz, 7A"
+        },
+        {
+          "title": "Noise",
+          "desc": "Ready: ≤30 dB(A); Print: ≤54 dB(A); Scan: ≤54 dB(A); Copy: ≤57 dB(A)"
+        },
+        {
+          "title": "Power Consumption",
+          "desc": "Print average: ≤650W; Ready: ≤60W; Sleep: ≤1W"
+        },
+        {
+          "title": "Country of Origin",
+          "desc": "India"
+        },
+        {
+          "title": "Warranty",
+          "desc": "5-Year Warranty Support, subject to applicable terms and conditions"
+        }
+      ],
+      "operating_system": [
+        {
+          "title": "Windows",
+          "desc": "Windows Server 2016 / Server 2019 / Server 2022 / Windows 10 (32/64-bit) / Windows 11 (64-bit)"
+        },
+        {
+          "title": "Mac OS",
+          "desc": "Mac OS 10.13, 10.14, 10.15, 11, 12, 13, 14, 15"
+        },
+        {
+          "title": "Linux",
+          "desc": "Ubuntu 16.04(x64) / 22.04 / 22.04 / 24.04, Maya, BOSS"
+        }
+      ],
+      "security": [
+        {
+          "title": "Secure Print",
+          "desc": "4-digit release code for confidential print jobs"
+        },
+        {
+          "title": "Access Control",
+          "desc": "Restrict access to printer settings and control panel functions"
+        },
+        {
+          "title": "Network Security",
+          "desc": "IPSec, SSL/TLS and 802.1X support"
+        }
+      ],
+      "features": [
+        {
+          "title": "High-Speed Printing",
+          "desc": "Printing up to 43 ppm (A4)"
+        },
+        {
+          "title": "Dual-Band Wi-Fi",
+          "desc": "Supports both 2.4 GHz and 5 GHz Wi-Fi"
+        },
+        {
+          "title": "High-Volume Paper Capacity",
+          "desc": "Expandable paper capacity up to 1,450 sheets"
+        },
+        {
+          "title": "Automatic Duplex",
+          "desc": "Automatic two-sided printing, copying and scanning"
+        },
+        {
+          "title": "Secure Printing",
+          "desc": "4-digit secure release code"
+        },
+        {
+          "title": "Toner Saving Mode",
+          "desc": "Toner-saving mode to reduce consumption and extend cartridge life"
+        }
+      ],
+      "consumable": [
+        {
+          "title": "Cartridge Style",
+          "desc": "Composite Cartridge"
+        },
+        {
+          "title": "Cartridge Yield - CWC T4843",
+          "desc": "3,000 sheets"
+        },
+        {
+          "title": "Cartridge Yield - CWC T4846",
+          "desc": "6,000 sheets"
+        },
+        {
+          "title": "Toner Cartridge",
+          "desc": "CWC T4843 / CWC T4846"
+        }
+      ]
+    },
+    "drivers": {}
+  },
+  {
+    "id": "cwc-p4843",
+    "name": "CWC P4843 Laser Printer",
+    "type": "Laser",
+    "color": "Mono",
+    "category": "printers",
+    "format": "A4",
+    "function": "Print Only",
+    "compatibleIds": [
+      "P4843-Tray-Single",
+      "P4843-Tray-Double"
+    ],
+    "speed": "41–45 ppm",
+    "image": "/images/P4843/main.webp",
+    "img1": "/images/P4843/img1.webp",
+    "img2": "/images/P4843/img2.webp",
+    "img3": "/images/P4843/img3.webp",
+    "specSummary": [
+      "Printing speed (A4): 41–45 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Silent printing with reduced noise"
+    ],
+    "details": {
+      "print_specification": [
+        {
+          "title": "Print speed",
+          "desc": "41–45 ppm"
+        },
+        {
+          "title": "Monthly duty cycle",
+          "desc": "150,000 pages"
+        },
+        {
+          "title": "Duplex printing",
+          "desc": "Automatic double-sided"
+        },
+        {
+          "title": "Operating system compatibility",
+          "desc": "Windows Server 2003/2008/2012, Windows XP/7/8/8.1/10/11, macOS 10.7–12, Linux (RHEL, CentOS, Fedora, Ubuntu)"
+        }
+      ],
+      "paper_handling": [
+        {
+          "title": "Paper input tray",
+          "desc": "250 sheets + 100-sheet bypass tray (optional 550-sheet tray)"
+        },
+        {
+          "title": "Paper output tray",
+          "desc": "150 sheets"
+        },
+        {
+          "title": "Media sizes",
+          "desc": "A4, A5, A6, B5 (ISO/JIS), Letter, Legal, Executive, Folio, Oficio, Statement, Postcard formats"
+        }
+      ],
+      "general": [
+        {
+          "title": "Function",
+          "desc": "Print"
+        },
+        {
+          "title": "Processor",
+          "desc": "1.2 GHz"
+        },
+        {
+          "title": "RAM",
+          "desc": "512 MB"
+        },
+        {
+          "title": "Print resolution",
+          "desc": "1200 x 1200 dpi"
+        },
+        {
+          "title": "First print out time",
+          "desc": "≤ 6.9 seconds"
+        },
+        {
+          "title": "Interface",
+          "desc": "Network, WiFi and USB"
+        },
+        {
+          "title": "Interface type",
+          "desc": "USB 2.0, Ethernet (10/100/1000), WiFi (2.4/5GHz)"
+        },
+        {
+          "title": "Power consumption",
+          "desc": "650W"
+        },
+        {
+          "title": "Country of origin",
+          "desc": "India"
+        },
+        {
+          "title": "Warranty",
+          "desc": "1 Year Standard Warranty"
+        }
+      ],
+      "package_specification": [
+        {
+          "title": "Dimensions (D×W×H)",
+          "desc": "364 x 344 x 257 mm"
+        },
+        {
+          "title": "Product weight",
+          "desc": "9.3 kg"
+        }
+      ],
+      "consumable": [
+        {
+          "title": "Consumable type",
+          "desc": "Composite"
+        },
+        {
+          "title": "Minimum cartridge yield (starter)",
+          "desc": "3000 pages"
+        },
+        {
+          "title": "Toner cartridge",
+          "desc": "CWC T4843"
+        }
+      ]
+    },
+    "drivers": {}
+  },
+  {
+    "id": "cwc-p310",
+    "name": "CWC P310 Laser Printer",
+    "type": "Laser",
+    "color": "Mono",
+    "category": "printers",
+    "format": "A4",
+    "function": "Print Only",
+    "compatibleIds": [],
+    "speed": "31–35 ppm",
+    "image": "/images/P310/main.webp",
+    "img1": "/images/P310/img1.webp",
+    "img2": "/images/P310/img2.webp",
+    "img3": "/images/P310/img3.webp",
+    "specSummary": [
+      "Printing speed (A4): 31–35 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ],
+    "details": {
+      "print_specification": [
+        {
+          "title": "Print speed",
+          "desc": "31–35 ppm"
+        },
+        {
+          "title": "Monthly Duty Cycle",
+          "desc": "80000 pages"
+        },
+        {
+          "title": "Duplex printing",
+          "desc": "Automatic double-sided"
+        },
+        {
+          "title": "Operating system compatibility",
+          "desc": "Windows Server 2003/2008/2012; Windows XP/Vista/7/8/8.1/10/11; macOS 10.7–12; Linux (Ubuntu)"
+        }
+      ],
+      "paper_handling": [
+        {
+          "title": "Paper input tray",
+          "desc": "250 sheets + Bypass: 1 sheet"
+        },
+        {
+          "title": "Paper output tray",
+          "desc": "150 sheets"
+        },
+        {
+          "title": "Media sizes",
+          "desc": "A4, A5, B5, A6, Letter, Legal, Executive, Folio, Envelopes, Postcards"
+        }
+      ],
+      "general": [
+        {
+          "title": "Function",
+          "desc": "Print"
+        },
+        {
+          "title": "Processor",
+          "desc": "800 MHz"
+        },
+        {
+          "title": "RAM",
+          "desc": "256 MB"
+        },
+        {
+          "title": "Print Resolution",
+          "desc": "1200 x 1200 dpi"
+        },
+        {
+          "title": "First output speed",
+          "desc": "≤ 8.2 seconds"
+        },
+        {
+          "title": "Interface",
+          "desc": "Network, WiFi and USB port"
+        },
+        {
+          "title": "Interface Type",
+          "desc": "USB 2.0, Ethernet (10/100), WiFi (802.11 b/g/n)"
+        },
+        {
+          "title": "Power consumption",
+          "desc": "525W"
+        },
+        {
+          "title": "Country of Origin",
+          "desc": "India"
+        },
+        {
+          "title": "Warranty",
+          "desc": "1 Year Standard Warranty"
+        }
+      ],
+      "consumable": [
+        {
+          "title": "Consumable type",
+          "desc": "Separate drum and toner / composite"
+        },
+        {
+          "title": "Minimum Cartridge Yield (Starter)",
+          "desc": "1500 pages"
+        },
+        {
+          "title": "Toner Cartridge",
+          "desc": "CWC-T310"
+        },
+        {
+          "title": "Drum Unit",
+          "desc": "CWC-D310"
+        }
+      ]
+    },
+    "drivers": {}
+  },
+  {
+    "id": "cwc-3336",
+    "name": "CWC 3336 Multifunction Laser Printer",
+    "type": "Laser",
+    "color": "Mono",
+    "category": "printers",
+    "format": "A4",
+    "function": "Multifunction",
+    "compatibleIds": [],
+    "speed": "31–35 ppm",
+    "image": "/images/3336/main.webp",
+    "img1": "/images/3336/img1.webp",
+    "img2": "/images/3336/img2.webp",
+    "img3": "/images/3336/img3.webp",
+    "specSummary": [
+      "Printing speed (A4): 31–35 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ],
+    "details": {
+      "print_specification": [
+        {
+          "title": "Print speed",
+          "desc": "31–35 ppm"
+        },
+        {
+          "title": "Monthly Duty Cycle",
+          "desc": "-"
+        },
+        {
+          "title": "Duplex printing",
+          "desc": "Automatic double-sided"
+        },
+        {
+          "title": "Operating system compatibility",
+          "desc": "Windows Server 2003/2008/2012; Windows XP/Vista/7/8/8.1/10/11 (32/64-bit); macOS 10.7–12; Linux (Ubuntu, RHEL, CentOS, Fedora)"
+        }
+      ],
+      "scan_specification": [
+        {
+          "title": "Scanner type",
+          "desc": "RADF / DADF / SPDF (50 pages)"
+        },
+        {
+          "title": "Scan speed",
+          "desc": "24 ppm (A4), 25 ppm (Letter)"
+        },
+        {
+          "title": "Scan destination",
+          "desc": "Email, PC, FTP, USB, Mobile"
+        },
+        {
+          "title": "Scan resolution",
+          "desc": "Flatbed: 1200 x 1200 dpi; ADF: 600 x 600 dpi"
+        },
+        {
+          "title": "Max. scan size",
+          "desc": "A4/Legal"
+        }
+      ],
+      "paper_handling": [
+        {
+          "title": "Paper input tray",
+          "desc": "250 sheets + Bypass: 1 sheet"
+        },
+        {
+          "title": "Paper output tray",
+          "desc": "150 sheets"
+        },
+        {
+          "title": "Media sizes",
+          "desc": "A4, A5, B5, A6, Letter, Legal, Executive, Folio, Oficio, Statement, Postcards, Envelopes"
+        }
+      ],
+      "general": [
+        {
+          "title": "Processor",
+          "desc": "800 MHz"
+        },
+        {
+          "title": "RAM",
+          "desc": "512 MB"
+        },
+        {
+          "title": "Print Resolution",
+          "desc": "1200 x 1200 dpi"
+        },
+        {
+          "title": "First output speed",
+          "desc": "≤ 8.2 seconds"
+        },
+        {
+          "title": "Interface",
+          "desc": "Network, WiFi and USB port"
+        },
+        {
+          "title": "Interface Type",
+          "desc": "USB 2.0, Ethernet (10/100), WiFi (802.11 b/g/n)"
+        },
+        {
+          "title": "Power consumption",
+          "desc": "550W"
+        },
+        {
+          "title": "Country of Origin",
+          "desc": "India"
+        },
+        {
+          "title": "Warranty",
+          "desc": "1 Year Standard Warranty"
+        }
+      ],
+      "consumable": [
+        {
+          "title": "Consumable type",
+          "desc": "Separate drum and toner / Composite"
+        },
+        {
+          "title": "Minimum Cartridge Yield (Starter)",
+          "desc": "1500 pages"
+        },
+        {
+          "title": "Toner Cartridge",
+          "desc": "CWC-T310, CWC-T3333, CWC-T3336"
+        },
+        {
+          "title": "Drum Unit",
+          "desc": "CWC-D310"
+        }
+      ]
+    },
+    "drivers": {}
+  }
+]

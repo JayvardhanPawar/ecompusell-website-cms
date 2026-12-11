@@ -1,0 +1,16 @@
+import {requestOrigin} from '@cwc/runtime';
+import {database} from './store';
+import {tokenHash,randomPassword} from './passwords';
+export const cookieName='__Host-cwc_cms';
+export const reply=(data:unknown,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}});
+export const fail=(e:unknown)=>reply({error:e instanceof CmsError?e.message:'Request failed. Please retry.'},e instanceof CmsError?e.status:500);
+export class CmsError extends Error{constructor(message:string,public status=400){super(message)}}
+export function origin(req:Request){if(req.headers.get('origin')!==requestOrigin(req))throw new CmsError('Invalid request origin',403)}
+export function owner(_req:Request){return false} // Provision the first administrator with the server-only setup command.
+export function token(req:Request){return(req.headers.get('cookie')||'').split(';').map(s=>s.trim()).find(s=>s.startsWith(cookieName+'='))?.slice(cookieName.length+1)||''}
+export function cookie(value:string,age=28800){return `${cookieName}=${value}; Path=/; Secure; HttpOnly; SameSite=Strict; Max-Age=${age}`}
+export async function rate(key:string,max=20){await database().prepare('INSERT INTO cms_limits(key,count,expires) VALUES(?,1,?) ON DUPLICATE KEY UPDATE count=CASE WHEN expires<? THEN 1 ELSE count+1 END,expires=CASE WHEN expires<? THEN VALUES(expires) ELSE expires END').bind(key,Date.now()+900000,Date.now(),Date.now()).run();const r=await database().prepare('SELECT count FROM cms_limits WHERE key=?').bind(key).first<any>();if(r.count>max)throw new CmsError('Too many attempts. Try again in 15 minutes.',429)}
+export async function session(req:Request,allowChange=false){const t=token(req);if(!t||t.length>200)throw new CmsError('Sign in required',401);const a=await database().prepare('SELECT a.id,a.username,a.name,a.role,a.must_change FROM cms_sessions s JOIN cms_accounts a ON a.id=s.account_id AND a.revision=s.revision WHERE s.hash=? AND s.expires>? AND s.last_seen>? AND a.disabled=0').bind(tokenHash(t),Date.now(),Date.now()-1800000).first<any>();if(!a)throw new CmsError('Sign in required',401);if(a.must_change&&!allowChange)throw new CmsError('Change your temporary password first',428);await database().prepare('UPDATE cms_sessions SET last_seen=? WHERE hash=?').bind(Date.now(),tokenHash(t)).run();return a}
+export async function newSession(id:string){const a=await database().prepare('SELECT revision FROM cms_accounts WHERE id=?').bind(id).first<any>();const t=randomPassword()+randomPassword();await database().prepare('INSERT INTO cms_sessions(hash,account_id,revision,expires,last_seen) VALUES(?,?,?,?,?)').bind(tokenHash(t),id,a.revision,Date.now()+28800000,Date.now()).run();return t}
+export function admin(a:any){if(a.role!=='admin')throw new CmsError('Administrator access required',403)}
+export async function body(req:Request,max=500000){const reader=req.body?.getReader();if(!reader)throw new CmsError('Empty request');let text='',size=0;const dec=new TextDecoder();while(true){const r=await reader.read();if(r.done)break;size+=r.value.length;if(size>max){await reader.cancel();throw new CmsError('Request too large',413)}text+=dec.decode(r.value,{stream:true})}text+=dec.decode();try{return JSON.parse(text)}catch{throw new CmsError('Invalid request')}}

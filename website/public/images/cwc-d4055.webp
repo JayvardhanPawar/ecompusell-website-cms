@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- <meta name="google-site-verification" content="8GFhJFiD5GJ050g8_Kd9uMh4VGck4hgHOYfUGvYISK4" /> -->
+  <meta name="google-site-verification" content="RjbJyEL2N8Vb_KKndLfvL9h9q_QLJtMATN9Tjql0VGU" />
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>E-Compusell Ltd. | Indian Printer Manufacturer & Supplier</title>
+  <meta name="description"
+    content="E-Compusell is an Indian printer manufacturer and supplier offering A3, A4,CWC printers, A4 multifunction printers, toners with technical support, service and warranty." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="E-Compusell Ltd. | Printers, Supplies & Support" />
+  <meta property="og:description"
+    content="E-Compusell Ltd. (CWC) — printers, printing supplies, and support, plus buying guides and how-tos on the CWC Blog." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="E-Compusell Ltd." />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="E-Compusell Ltd. | Printers, Supplies & Support" />
+  <meta name="twitter:description"
+    content="E-Compusell Ltd. (CWC) — printers, printing supplies, and support, plus buying guides and how-tos on the CWC Blog." />
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+
+
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Corporation",
+  "name": "E-Compusell Limited",
+  "alternateName": "CWC",
+  "url": "https://www.ecompusell.com/about",
+  "logo": "https://www.ecompusell.com/images/new_cwc_logo.png",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "18002127110",
+    "contactType": "customer service",
+    "areaServed": "IN",
+    "availableLanguage": "Hindi"
+  },
+  "sameAs": [
+    "https://www.instagram.com/_ecompusell_/",
+    "http://linkedin.com/company/ecompusell-ltd",
+    "https://www.ecompusell.com/",
+    "https://www.facebook.com/cwcprinters/"
+  ]
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "WebSite",
+  "name": "ecompusell",
+  "url": "https://www.ecompusell.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.ecompusell.com/products?category=all{search_term_string}cwc printer",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+  <script type="module" crossorigin src="/assets/index-DWKlqEHM.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-hzOEsLAM.css">
+</head>
+
+<body>
+  <div id="root"></div>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+import {publicDownloads} from '../downloads';
+import {normalizeProduct} from '../product-images';
+import {getSupportStorage} from '../support-storage';
+import {seeds,Doc} from './data';
+export const database=()=>getSupportStorage().db;
+export async function documents(){const rows=await database().prepare('SELECT * FROM cms_documents').all<any>();const map=new Map(seeds().map(d=>[d.key,d]));for(const r of rows.results)map.set(r.key,{key:r.key,kind:r.kind,label:r.label,draft:JSON.parse(r.draft),published:r.published?JSON.parse(r.published):null,version:r.version,status:r.status,updatedAt:r.updated_at});for(const d of [...map.values()]){if(!['product','blog','event'].includes(d.kind))continue;const path='/'+({product:'products',blog:'blogs',event:'events'} as Record<string,string>)[d.kind]+'/'+(d.draft.id||d.draft.slug),key='page:'+path;if(!map.has(key)){const draft={path,title:'',description:'',copy:{},assets:{},links:{},hidden:[],removed:[],blocks:[]};map.set(key,{key,kind:'page',label:d.label+' · page sections',draft,published:draft,version:0,status:'Published'})}}return [...map.values()]}
+export async function published(){return (await documents()).filter(d=>d.published&&d.kind!=='warranty').map(d=>({key:d.key,kind:d.kind,data:d.kind==='product'?publicDownloads(normalizeProduct(d.published),true):d.kind==='resource'?publicDownloads(d.published,true):d.published}))}
+export async function getPublished(key:string){const row=await database().prepare('SELECT published FROM cms_documents WHERE `key`=?').bind(key).first<{published:string|null}>();const data=row?(row.published?JSON.parse(row.published):null):seeds().find(d=>d.key===key)?.published||null;return key.startsWith('product:')?publicDownloads(normalizeProduct(data),true):key.startsWith('resource:')?publicDownloads(data,true):data}
+export async function log(actor:string,action:string,target:string){await database().prepare('INSERT INTO cms_audit(id,actor,action,target,created_at) VALUES(?,?,?,?,?)').bind(crypto.randomUUID(),actor,action,target,new Date().toISOString()).run()}
+
+export const pagePathsForSitemap=['/','/about','/products','/consumables','/contact','/blogs','/events','/support',...['drivers','guides','tutorials','app','after-sales','warranty','centres','policy','faq'].map(x=>'/support/'+x)];

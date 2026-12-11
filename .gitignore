@@ -1,0 +1,10 @@
+**/node_modules/
+**/.env*
+**/.sites-runtime/
+**/.wrangler/
+**/dist/
+**/.next/
+**/.vinext/
+**/coverage/
+**/*.tsbuildinfo
+.DS_Store

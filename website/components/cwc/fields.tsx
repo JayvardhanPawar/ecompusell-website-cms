@@ -1,0 +1,3 @@
+'use client';
+import {Select,SelectContent,SelectItem,SelectTrigger,SelectValue} from '@/components/ui/select';
+export function Choice({name,label,options,value,onChange,required=true}:{name:string;label:string;options:string[];value?:string;onChange?:(v:string)=>void;required?:boolean}){return <div className="field"><label htmlFor={name}>{label}{required?' *':''}</label><Select name={name} value={value} onValueChange={onChange} required={required}><SelectTrigger id={name} className="cwc-select"><SelectValue placeholder="Please select"/></SelectTrigger><SelectContent className="cwc-options">{options.map(x=><SelectItem key={x} value={x}>{x}</SelectItem>)}</SelectContent></Select></div>}

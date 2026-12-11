@@ -1,0 +1,46 @@
+name: Validate Website and CMS
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  node-and-mysql:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: ci-disposable-only
+          MYSQL_DATABASE: cwc_test_website
+        ports:
+          - 33306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h localhost -pci-disposable-only"
+          --health-interval=10s --health-timeout=5s --health-retries=12
+    env:
+      CWC_ENVIRONMENT: staging
+      APP_URL: https://staging.example.com
+      DB_HOST: 127.0.0.1
+      DB_PORT: 33306
+      DB_USER: root
+      DB_PASSWORD: ci-disposable-only
+      DB_SSL: 'false'
+      WEBSITE_TEST_DB: cwc_test_website
+      EMAIL_ENABLED: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.25.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test
+      - run: pnpm test:mysql
+      - run: pnpm check
+      - run: pnpm build
+# This workflow validates code only. It never deploys or contacts Odoo.

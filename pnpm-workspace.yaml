@@ -1,0 +1,6 @@
+packages:
+  - website
+  - packages/*
+allowBuilds:
+  esbuild: true
+  unrs-resolver: true

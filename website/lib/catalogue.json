@@ -1,0 +1,1093 @@
+[
+  {
+    "id": "cwc-4500s",
+    "name": "CWC 4500s Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/4500s/main.webp",
+    "speed": "45\u201349 ppm",
+    "features": [
+      "Print speed: 45\u201349 ppm",
+      "First print out time: \u2264 5.9 seconds",
+      "Print, Copy & Scan",
+      "Legal-size Flatbed + SPDF scanner",
+      "60-sheet ADF capacity",
+      "Automatic duplex printing, copying and scanning",
+      "1GB DDR3 memory",
+      "1.2 GHz processor",
+      "3.5-inch touch screen",
+      "Dual-band Wi-Fi 2.4 GHz / 5 GHz",
+      "Maximum paper input capacity: 1,450 sheets",
+      "Print languages: PCL6, PS",
+      "USB 2.0, Ethernet and Wi-Fi connectivity",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-4055",
+    "name": "CWC 4055 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/4055/main.webp",
+    "speed": "41\u201345 ppm",
+    "features": [
+      "Print speed: 41\u201345 ppm",
+      "First print out time: \u2264 6.9 seconds",
+      "Print, Copy, Scan & Fax",
+      "Automatic duplex printing",
+      "Flatbed + DADF (SPDF) scanning",
+      "60-sheet ADF capacity",
+      "512 MB memory",
+      "1.2 GHz processor",
+      "3.5-inch touch screen display",
+      "Dual-band Wi-Fi 2.4 GHz / 5 GHz",
+      "Maximum paper input capacity: 1,450 sheets",
+      "1200 \u00d7 1200 dpi print resolution",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-p4843",
+    "name": "CWC P4843 Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P4843/main.webp",
+    "speed": "41\u201345 ppm",
+    "features": [
+      "Printing speed (A4): 41\u201345 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Silent printing with reduced noise"
+    ]
+  },
+  {
+    "id": "cwc-p310",
+    "name": "CWC P310 Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P310/main.webp",
+    "speed": "31\u201335 ppm",
+    "features": [
+      "Printing speed (A4): 31\u201335 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-p9850",
+    "name": "CWC P9850 Single Function Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/cwc-p9850/main.webp",
+    "speed": "46\u201350 ppm",
+    "features": [
+      "Printing speed (A4): 46\u201350 ppm",
+      "Connection method: Network, WiFi and USB"
+    ]
+  },
+  {
+    "id": "cwc-m8950",
+    "name": "CWC M8950 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print, Scan, Copy, Fax (Optional)",
+    "image": "/images/cwc-m8950/main.webp",
+    "speed": "46\u201350 ppm",
+    "features": [
+      "Printing speed (A4): 46\u201350 ppm",
+      "Connection method: Network, WiFi and USB, Fax (Optional)"
+    ]
+  },
+  {
+    "id": "cwc-3336",
+    "name": "CWC 3336 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/3336/main.webp",
+    "speed": "31\u201335 ppm",
+    "features": [
+      "Printing speed (A4): 31\u201335 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-m251-new",
+    "name": "CWC M251 Multifunction Color Laser Printer - New",
+    "category": "printers",
+    "format": "A4",
+    "color": "Color",
+    "function": "Print, Scan & Copy",
+    "image": "/images/cwc-m251-new/main.webp",
+    "speed": "26\u201330 ppm",
+    "features": [
+      "Printing speed: 26\u201330 ppm",
+      "Connection method: Network, WiFi and USB port"
+    ]
+  },
+  {
+    "id": "cwc-m251",
+    "name": "CWC M251 Color Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Color",
+    "function": "Multifunction",
+    "image": "/images/M251/main.webp",
+    "speed": "25\u201326 ppm",
+    "features": [
+      "Printing speed (A4): 25\u201326 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-p211-upgraded",
+    "name": "CWC P211 Color Laser Printer (Upgraded)",
+    "category": "printers",
+    "format": "A4",
+    "color": "Color",
+    "function": "Print Only",
+    "image": "/images/cwc-p211-upgraded/main.webp",
+    "speed": "26\u201330 ppm",
+    "features": [
+      "Printing speed (A4): 26\u201330 ppm",
+      "Connection method: Network, WiFi and USB"
+    ]
+  },
+  {
+    "id": "cwc-p211",
+    "name": "CWC P211 Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Color",
+    "function": "Print Only",
+    "image": "/images/P211/main.webp",
+    "speed": "25\u201326 ppm",
+    "features": [
+      "Printing speed (A4): 25\u201326 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-p4820nw",
+    "name": "CWC P4820NW Color Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Color",
+    "function": "Print Only",
+    "image": "/images/cwc-p4820nw/main.webp",
+    "speed": "31\u201335 ppm",
+    "features": [
+      "Printing speed (A4): 31\u201335 ppm",
+      "WiFi 2.4GHz & 5GHz",
+      "Automatic duplex printing"
+    ]
+  },
+  {
+    "id": "cwc-m4820nw",
+    "name": "CWC M4820NW Multifunction Printer (Color)",
+    "category": "printers",
+    "format": "A4",
+    "color": "Color",
+    "function": "Multifunction",
+    "image": "/images/cwc-m4820nw/main.webp",
+    "speed": "31\u201335 ppm",
+    "features": [
+      "Printing speed: 31\u201335 ppm",
+      "Automatic duplex printing",
+      "Print resolution up to 2400 x 600 dpi (4800 CQ)",
+      "Color flatbed scanner with ADF",
+      "2.4 and 5GHz wireless support",
+      "250-sheet standard tray capacity"
+    ]
+  },
+  {
+    "id": "cwc-2500s",
+    "name": "CWC 2500S A3 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A3",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/cwc-2500s/main.webp",
+    "speed": "21\u201325 ppm",
+    "features": [
+      "Print speed: 21\u201325 ppm",
+      "A3 Multifunction Laser Printer",
+      "USB, Ethernet and Dual-Band WiFi connectivity",
+      "Flatbed + RADF scanner",
+      "4-line LCD control panel",
+      "Up to 100000 pages monthly duty cycle"
+    ]
+  },
+  {
+    "id": "cwc-2500s-colour",
+    "name": "CWC 2500S Colour A3 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A3",
+    "color": "Color",
+    "function": "Multifunction",
+    "image": "/images/cwc-2500s-colour/main.webp",
+    "speed": "21\u201325 ppm",
+    "features": [
+      "Colour A3 Multifunction Laser Printer",
+      "Print speed: 21\u201325 ppm",
+      "USB, Ethernet and Dual-Band WiFi connectivity",
+      "Flatbed + RADF scanner",
+      "4-line LCD control panel",
+      "Up to 100000 pages monthly duty cycle"
+    ]
+  },
+  {
+    "id": "cwc-2700s",
+    "name": "CWC 2700S A3 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A3",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/cwc-2700s/main.webp",
+    "speed": "26\u201330 ppm",
+    "features": [
+      "Print speed: 26\u201330 ppm",
+      "A3 Multifunction Laser Printer",
+      "USB, Ethernet and Dual-Band WiFi connectivity",
+      "Flatbed + RADF scanner",
+      "4-line LCD control panel",
+      "Up to 100000 pages monthly duty cycle"
+    ]
+  },
+  {
+    "id": "cwc-p311-new",
+    "name": "CWC P311 Laser Printer - New",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print",
+    "image": "/images/cwc-p311-new/main.webp",
+    "speed": "26\u201330 ppm",
+    "features": [
+      "Printing speed: 26\u201330 ppm",
+      "Connection method: USB Port"
+    ]
+  },
+  {
+    "id": "cwc-m8920",
+    "name": "CWC M8920 Multifunction Color Laser Printer",
+    "category": "printers",
+    "format": "",
+    "color": "Color",
+    "function": "Print, Scan & Copy",
+    "image": "/images/cwc-m8920/main.webp",
+    "speed": "21\u201325 ppm",
+    "features": [
+      "Printing speed: 21\u201325 ppm",
+      "Connection method: USB, Network and WiFi"
+    ]
+  },
+  {
+    "id": "cwc-p9820",
+    "name": "CWC P9820 Color Laser Printer",
+    "category": "printers",
+    "format": "",
+    "color": "Color",
+    "function": "Print",
+    "image": "/images/cwc-p9820/main.webp",
+    "speed": "21\u201325 ppm",
+    "features": [
+      "Printing speed: 21\u201325 ppm",
+      "Connection method: USB, Network and WiFi"
+    ]
+  },
+  {
+    "id": "cwc-8000s",
+    "name": "CWC 8000s Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print, Scan & Copy",
+    "image": "/images/cwc-8000s/main.webp",
+    "speed": "46\u201350 ppm",
+    "features": [
+      "Printing speed (A4): 46\u201350 ppm",
+      "Connection method: Network, WiFi and USB"
+    ]
+  },
+  {
+    "id": "cwc-9000s",
+    "name": "CWC 9000s Single Function Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print",
+    "image": "/images/cwc-9000s/main.webp",
+    "speed": "46\u201350 ppm",
+    "features": [
+      "Printing speed (A4): 46\u201350 ppm",
+      "Connection method: Network, WiFi and USB"
+    ]
+  },
+  {
+    "id": "cwc-p5028",
+    "name": "CWC P5028 Single Function",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/cwc-p5028/main.webp",
+    "speed": "26\u201330 ppm",
+    "features": [
+      "Printing speed (A4): 26\u201330 ppm",
+      "Connection method: Network, WiFi and USB"
+    ]
+  },
+  {
+    "id": "cwc-cm3250",
+    "name": "CWC CM3250 Multifunction Color Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Color",
+    "function": "Print, Scan & Copy",
+    "image": "/images/cwc-cm3250/main.webp",
+    "speed": "26\u201330 ppm",
+    "features": [
+      "Printing speed (A4): 26\u201330 ppm",
+      "Connection method: Network and USB"
+    ]
+  },
+  {
+    "id": "cwc-cp3250",
+    "name": "CWC CP3250 Color Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Color",
+    "function": "Print Only",
+    "image": "/images/cwc-cp3250/main.webp",
+    "speed": "26\u201330 ppm",
+    "features": [
+      "Printing speed (A4): 26\u201330 ppm",
+      "Color Laser Printer",
+      "Automatic Duplex Printing",
+      "Network and USB Connectivity"
+    ]
+  },
+  {
+    "id": "cwc-m1005nw",
+    "name": "CWC 1005N/W Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/cwc-m1005nw/main.webp",
+    "speed": "20 ppm",
+    "features": [
+      "Printing speed (A4): 20ppm",
+      "Connection method: Network and USB",
+      "Basic function: Print, Copy, Scan",
+      "Security features protect against cyber threats"
+    ]
+  },
+  {
+    "id": "cwc-2100s",
+    "name": "CWC 2100S Multifunction Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Color",
+    "function": "Multifunction",
+    "image": "/images/cwc-2100s/main.webp",
+    "speed": "Up to 30PPM (Mono) and 26PPM (Colour)",
+    "features": [
+      "Printing speed (A4): Up to 30PPM (Mono) and 26PPM (Colour)",
+      "Connection method: Hi-Speed USB 2.0, Wired / Wireless LAN",
+      "Print Technology: Ink Tank",
+      "MAKE IN INDIA"
+    ]
+  },
+  {
+    "id": "cwc-400s",
+    "name": "CWC-400S Colour Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Color",
+    "function": "Print Only",
+    "image": "/images/cwc-400s/main.webp",
+    "speed": "40\u201344 ppm",
+    "features": [
+      "Printing speed (A4): 41 to 45 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Basic function: Print",
+      "Automatic duplex printing",
+      "1200 x 1200 dpi resolution",
+      "Monthly duty cycle: 80000 pages"
+    ]
+  },
+  {
+    "id": "cwc-m5023",
+    "name": "CWC M5023 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A3",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/cwc-m5023/main.webp",
+    "speed": "21\u201325 ppm",
+    "features": [
+      "Printing speed (A4): 21\u201325 ppm",
+      "Basic function: Print, Copy, Scan",
+      "Connection method: Network, WiFi and USB",
+      "Automatic duplex support",
+      "A3 multifunction laser printer",
+      "High duty cycle up to 110,000 pages"
+    ]
+  },
+  {
+    "id": "cwc-m5040dnw",
+    "name": "CWC M5040DN/W Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M5040DNW/main.webp",
+    "speed": "43 ppm",
+    "features": [
+      "Printing speed (A4): 43 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Basic function: Print, Copy, Scan",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Silent printing, reduced noise"
+    ]
+  },
+  {
+    "id": "cwc-m2010dnw",
+    "name": "CWC M2010DN/W Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M2010DNW/main.webp",
+    "speed": "21 ppmto 25 ppm",
+    "features": [
+      "Printing speed (A4): 21-25 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Basic function: Print, Copy, Scan",
+      "Automatic duplex printing",
+      "Security features protect against cyber threats"
+    ]
+  },
+  {
+    "id": "cwc-m305",
+    "name": "CWC M305 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M305/main.webp",
+    "speed": "30\u201332 ppm",
+    "features": [
+      "Printing speed (A4): 30\u201332 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-mb5020nw",
+    "name": "CWC MB5020N/W Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/MB5020NW/main.webp",
+    "speed": "23 ppm",
+    "features": [
+      "Printing speed (A4): 23 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Basic function: Print, Copy, Scan",
+      "Security features protect against cyber threats"
+    ]
+  },
+  {
+    "id": "cwc-m5028",
+    "name": "CWC M5028 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M5028/main.webp",
+    "speed": "28 ppm",
+    "features": [
+      "Printing speed (A4): 28 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-7100s",
+    "name": "CWC 7100S MFP Colour Laser Printer",
+    "category": "printers",
+    "format": "A3",
+    "color": "Color",
+    "function": "Multifunction",
+    "image": "/images/M5023/main.webp",
+    "speed": "30 / 25 / 20 ppm",
+    "features": [
+      "Printing speed (A4): 30 / 25 / 20 ppm",
+      "First Print Out Time: 6.7 sec (Color) / 4.4 sec (Mono)",
+      "Basic function: Print, Copy, Scan",
+      "Automatic duplex printing",
+      "One-step driver installation"
+    ]
+  },
+  {
+    "id": "cwc-m4843",
+    "name": "CWC M4843 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M4843/main.webp",
+    "speed": "43 ppm",
+    "features": [
+      "Printing speed (A4): 43 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-m235",
+    "name": "CWC M235 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M235/main.webp",
+    "speed": "35 ppm",
+    "features": [
+      "Printing speed (A4): 35 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-m5045",
+    "name": "CWC M5045 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M5045/main.webp",
+    "speed": "50 ppm",
+    "features": [
+      "Printing speed (A4): 50 ppm",
+      "Connection method: Network, WiFi, and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-m315",
+    "name": "CWC M315 Color Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Color",
+    "function": "Multifunction",
+    "image": "/images/M315/main.webp",
+    "speed": "31\u201333 ppm",
+    "features": [
+      "Printing speed (A4): 31\u201333 ppm",
+      "Connection method: Network, WiFi, and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-4620fnw",
+    "name": "CWC 4620FNW Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/4620FNW/main.webp",
+    "speed": "46\u201350 ppm",
+    "features": [
+      "Printing speed (A4): 46\u201350 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-dmlp9100",
+    "name": "CWC DMLP9100 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/DMLP9100/main.webp",
+    "speed": "32 ppm (Simplex), 15 ppm (Duplex)",
+    "features": [
+      "Printing speed (A4): 32 ppm (Simplex), 15 ppm (Duplex)",
+      "Connection method: Network, WiFi, Fax and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-1020",
+    "name": "CWC 1020 Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/1020/main.webp",
+    "speed": "21 ppm",
+    "features": [
+      "Printing speed (A4): 21 ppm",
+      "Connection method: USB and WiFi",
+      "Security features protect against cyber threats"
+    ]
+  },
+  {
+    "id": "cwc-m225",
+    "name": "CWC M225 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M225/main.webp",
+    "speed": "36 ppm",
+    "features": [
+      "Printing speed (A4): 36 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-m5036",
+    "name": "CWC M5036 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M5036/main.webp",
+    "speed": "35 ppm",
+    "features": [
+      "Printing speed (A4): 35 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-7100s-mono",
+    "name": "CWC 7100S MFP Mono Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M5023/main.webp",
+    "speed": "25\u201335 ppm",
+    "features": [
+      "Printing speed (A4): 25\u201335 ppm",
+      "Connection method: Network, WiFi and USB",
+      "First Print Out Time: As fast as 4.4 seconds (B/W)",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-m5025",
+    "name": "CWC M5025 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A3",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M5025/main.webp",
+    "speed": "27 ppm",
+    "features": [
+      "Printing speed (A4): 27 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-m320",
+    "name": "CWC M320 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A3",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M320/main.webp",
+    "speed": "23 ppm",
+    "features": [
+      "Printing speed (A4): 23 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-3300s",
+    "name": "CWC 3300S Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/3300S/main.webp",
+    "speed": "31\u201335 ppm",
+    "features": [
+      "Printing speed (A4): 31\u201335 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-4555",
+    "name": "CWC 4555 Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/4555/main.webp",
+    "speed": "42\u201344 ppm",
+    "features": [
+      "Printing speed (A4): 42\u201344 ppm",
+      "Connection method: Network, WiFi, USB, Bluetooth",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "Flatbed + DADF scanning",
+      "Touchscreen control panel"
+    ]
+  },
+  {
+    "id": "cwc-m5030dnw",
+    "name": "CWC M5030DN/W Multifunction Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print, Scan & Copy",
+    "image": "/images/cwc-m5030dnw/main.webp",
+    "speed": "33 ppm",
+    "features": [
+      "Printing speed (A4): 33 ppm",
+      "Connection method: Network, WiFi and USB"
+    ]
+  },
+  {
+    "id": "cwc-8200s-color",
+    "name": "CWC 8200S Multifunction Color Laser Printer",
+    "category": "printers",
+    "format": "A3",
+    "color": "Color",
+    "function": "Multifunction",
+    "image": "/images/M5023/main.webp",
+    "speed": "30\u201370 ppm",
+    "features": [
+      "Printing speed (A4): 30\u201370 ppm",
+      "Print Technology: Color Laser",
+      "Functions: Print, Copy, Scan",
+      "Automatic duplex printing",
+      "High-speed scanning up to 161 ipm",
+      "Enterprise-grade performance with mobile printing"
+    ]
+  },
+  {
+    "id": "cwc-8200s-mono",
+    "name": "CWC 8200S Multifunction Mono Laser Printer",
+    "category": "printers",
+    "format": "A3",
+    "color": "Mono",
+    "function": "Multifunction",
+    "image": "/images/M5023/main.webp",
+    "speed": "45\u201372 ppm",
+    "features": [
+      "Printing speed (A4): 45\u201372 ppm",
+      "Print Technology: Mono Laser",
+      "Functions: Print, Copy, Scan",
+      "Automatic duplex printing",
+      "High-speed scanning up to 161 ipm",
+      "Enterprise-grade performance with mobile printing"
+    ]
+  },
+  {
+    "id": "cwc-7000s",
+    "name": "CWC 7000S Color Laser Printer",
+    "category": "printers",
+    "format": "A3",
+    "color": "Color",
+    "function": "Print Only",
+    "image": "/images/7000S/main.webp",
+    "speed": "Up to 35 ppm",
+    "features": [
+      "Printing speed (A4): Up to 35 ppm",
+      "Connection method: USB 3.0, Ethernet, WiFi (Optional)",
+      "Print Technology: Color Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-p5036",
+    "name": "CWC P5036 Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P5036/main.webp",
+    "speed": "35 ppm",
+    "features": [
+      "Printing speed (A4): 35 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-p311",
+    "name": "CWC P311 Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P311/main.webp",
+    "speed": "34 ppm",
+    "features": [
+      "Printing speed (A4): 34 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Print Technology: Laser",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Made in India"
+    ]
+  },
+  {
+    "id": "cwc-p5040dnw",
+    "name": "CWC P5040DN/W Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P5040DNW/main.webp",
+    "speed": "43 ppm",
+    "features": [
+      "Printing speed (A4): 43 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Automatic duplex printing",
+      "One-step driver installation",
+      "Silent printing with reduced noise"
+    ]
+  },
+  {
+    "id": "cwc-p5030dnw",
+    "name": "CWC P5030DN/W Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P5030DNW/main.webp",
+    "speed": "33\u201335 ppm",
+    "features": [
+      "Printing speed (A4): 33\u201335 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Automatic duplex printing",
+      "Security features for enhanced protection",
+      "Reliable high-speed performance"
+    ]
+  },
+  {
+    "id": "cwc-p5010dnw",
+    "name": "CWC P5010DN/W Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P5010DNW/main.webp",
+    "speed": "21\u201325 ppm",
+    "features": [
+      "Printing speed (A4): 21\u201325 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Automatic duplex printing",
+      "Enhanced security features",
+      "Compact and efficient design"
+    ]
+  },
+  {
+    "id": "cwc-pb5020nw",
+    "name": "CWC PB5020N/W Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P5020/main.webp",
+    "speed": "23 ppm",
+    "features": [
+      "Printing speed (A4): 23 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Compact and lightweight design",
+      "Enhanced security features",
+      "Ideal for home and small office use"
+    ]
+  },
+  {
+    "id": "cwc-p5020",
+    "name": "CWC P5020 Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P5020/main.webp",
+    "speed": "23 ppm",
+    "features": [
+      "Printing speed (A4): 23 ppm",
+      "Connection method: USB",
+      "Compact and lightweight design",
+      "Enhanced security features",
+      "Ideal for home and basic office use"
+    ]
+  },
+  {
+    "id": "cwc-1020nw",
+    "name": "CWC 1020N/W Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/1020NW/main.webp",
+    "speed": "20 ppm",
+    "features": [
+      "Printing speed (A4): 20 ppm",
+      "Connection method: Network and USB",
+      "Compact design for small spaces",
+      "Reliable performance for daily printing",
+      "Security features for safe operation"
+    ]
+  },
+  {
+    "id": "cwc-p230",
+    "name": "CWC P230 Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P230/main.webp",
+    "speed": "33\u201335 ppm",
+    "features": [
+      "Printing speed (A4): 33\u201335 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Automatic duplex printing",
+      "Silent printing with reduced noise",
+      "Fast and efficient office performance"
+    ]
+  },
+  {
+    "id": "cwc-p330",
+    "name": "CWC P330 Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P330/main.webp",
+    "speed": "30\u201332 ppm",
+    "features": [
+      "Printing speed (A4): 30\u201332 ppm",
+      "Connection method: High-speed USB 2.0",
+      "Automatic duplex printing",
+      "Silent printing with reduced noise",
+      "Simple plug-and-play setup"
+    ]
+  },
+  {
+    "id": "cwc-p5022",
+    "name": "CWC P5022 Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P5022/main.webp",
+    "speed": "26 ppm",
+    "features": [
+      "Printing speed (A4): 26 ppm",
+      "Connection method: Network, WiFi and USB",
+      "Automatic duplex printing",
+      "Silent printing with reduced noise",
+      "Reliable everyday office performance"
+    ]
+  },
+  {
+    "id": "cwc-p5045",
+    "name": "CWC P5045 Laser Printer",
+    "category": "printers",
+    "format": "A4",
+    "color": "Mono",
+    "function": "Print Only",
+    "image": "/images/P5045/main.webp",
+    "speed": "45\u201350 ppm",
+    "features": [
+      "Printing speed (A4): 45\u201350 ppm",
+      "Connection method: USB, Network, WiFi",
+      "Automatic duplex printing",
+      "High-speed enterprise performance",
+      "Silent printing with reduced noise"
+    ]
+  }
+]

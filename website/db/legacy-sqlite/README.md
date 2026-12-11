@@ -1,0 +1,1 @@
+Historical Cloudflare/SQLite schema reference only. Do not execute these files on MySQL. The Node migration command reads ../mysql.sql exclusively. Existing private data requires a separate backed-up export/import and verification before cutover.

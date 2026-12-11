@@ -1,0 +1,20 @@
+{
+  "name": "cwc-website-cms",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "build:website": "pnpm --filter @cwc/website build",
+    "check": "pnpm -r check",
+    "test": "node --test tests/*.test.mjs",
+    "test:mysql": "node tests/mysql.integration.mjs",
+    "build": "node scripts/build-hostinger.mjs",
+    "start": "cd website && node scripts/start.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.11"
+  }
+}
